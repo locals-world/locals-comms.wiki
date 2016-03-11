@@ -1,1 +1,1 @@
-Welcome to the locals-comms wiki!
+![](https://raw.githubusercontent.com/locals-world/locals-website/master/app/images/introotje2.png)
