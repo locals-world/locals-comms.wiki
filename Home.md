@@ -1,5 +1,7 @@
 ![](https://raw.githubusercontent.com/locals-world/locals-website/master/app/images/introotje2.png)
 
+###Welcome, we're Locals.
+
 Locals is a decentralised app, running on the Ethereum blockchain.
 Locals is the tool belt to interact with, create and sustain a local community.
 
