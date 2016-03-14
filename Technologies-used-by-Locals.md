@@ -44,37 +44,34 @@ Your avatar (or another entity) can now become the owner and/or occupant of this
 ####Validations contract
 A validation contract in Locals will look like this:
 
-`
+`contract LocalsValidation {`
+    `uint validationcount;`
+    `address owner;`
+    `mapping (address => uint) public validators;`
 
-contract LocalsValidation {
-    uint validationcount;
-    address owner;
-    mapping (address => uint) public validators;
+    `event ValidationAdded(address validator);`
 
-    event ValidationAdded(address validator);
-
-    function LocalsValidation() {
-        validationcount = 0;
-        owner = msg.sender;
-    }
+    `function LocalsValidation() {`
+        `validationcount = 0;`
+        `owner = msg.sender;`
+    `}`
     
-    function addValidation() returns (uint returnCode) {
-        // Already validated ?
-        if (validators[msg.sender] == 1) return 1;
-        validators[msg.sender]= 1;
-        validationcount++;
+    `function addValidation() returns (uint returnCode) {`
+        `// Already validated ?`
+        `if (validators[msg.sender] == 1) return 1;`
+        `validators[msg.sender]= 1;`
+        `validationcount++;`
         
-        owner.send(msg.value);
-        ValidationAdded(msg.sender);
-        return 0;
-    }
+        `owner.send(msg.value);`
+        `ValidationAdded(msg.sender);`
+        `return 0;`
+    `}`
     
-    function countValidations() constant returns (uint count) {
-        return validationcount;
-    }
-}
+    `function countValidations() constant returns (uint count) {`
+        `return validationcount;`
+    `}`
+`}`
 
-`
 
 ###Pet example
 Say as a local community, we find animal wellbeing very important. We don’t like the nuisance wild cats and dogs bring to our community. That’s why our local community has decided that we should incentivize pet owners to get their pet sterilized. 
