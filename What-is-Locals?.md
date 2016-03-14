@@ -1,4 +1,4 @@
-What is Locals?
+###What is Locals?
 Locals is a decentralised app, running on the Ethereum blockchain.
 Locals is the tool belt to interact with, create and sustain a local community.
 
