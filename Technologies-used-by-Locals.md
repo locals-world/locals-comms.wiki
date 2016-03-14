@@ -41,8 +41,10 @@ A residence object can be added to Locals, the data that makes up a residence is
 stored in a smart contract. This hash is validated by 2 neighbours.
 Your avatar (or another entity) can now become the owner and/or occupant of this residence. The residence is an entity in itself, so it can do transactions, receive funds, and has a history of owners and occupants. 
 
-####Validations contract
-A validation contract in Locals will look like this:
+####Smart contract
+
+Our smart contracts are written in Solidity - a language for smart contracts on Ethereum.
+For example our validation contract in Locals looks like this:
 
     contract LocalsValidation {
         uint validationcount;
