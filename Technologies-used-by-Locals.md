@@ -43,6 +43,7 @@ Your avatar (or another entity) can now become the owner and/or occupant of this
 
 ####Validations contract
 A validation contract in Locals will look like this:
+
 `
 contract LocalsValidation {
     uint validationcount;
