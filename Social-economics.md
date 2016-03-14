@@ -1,1 +1,3 @@
 waardecreatie / uitwisselen van waarde / alignment of the network ....
+
+web of trust
