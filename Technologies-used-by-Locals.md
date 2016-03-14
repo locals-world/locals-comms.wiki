@@ -1,3 +1,5 @@
+##Technological foundation of Locals
+
 ###Ethereum
 [https://ethereum.org/](https://ethereum.org/)
 
@@ -27,5 +29,25 @@ IPFS is a peer-to-peer distributed file system that seeks to connect all computi
 [Web3-wallet on GitHub](https://github.com/sponnet/web3-wallet)
 
 Web3-Wallet is a Polymer element wrapping web3js and lightwallet for creating polymer apps that interact with the Ethereum blockchain without having to run a local Ethereum node.
+
+##Smart objects
+
+Locals consists of a collection of smart objects. A smart object has a user interface, data and a smart contract. 
+
+Smart objects allow can interact with other smart objects in a locals community - sharing LocalCoin as a means to transfer value to eachother.
+
+###Proof of residence example
+A residence object can be added to Locals, the data that makes up a residence is hashed and 
+stored in a smart contract. This hash is validated by 2 neighbours.
+Your avatar (or another entity) can now become the owner and/or occupant of this residence. The residence is an entity in itself, so it can do transactions, receive funds, and has a history of owners and occupants. 
+
+###Pet example
+Say as a local community, we find animal wellbeing very important. We don’t like the nuisance wild cats and dogs bring to our community. That’s why our local community has decided that we should incentivize pet owners to get their pet sterilized. 
+Our community has created a new smart contract:
+IF your pet lives in our community, and is not sterilized yet, the community fund sends LocalCoins to your pet’s contract. These coins can only be used to pay for an animal care professional who is validated by members of the community.
+The pet can then get itself sterilized, and pay the animal care professional.
+
+
+
 
 
