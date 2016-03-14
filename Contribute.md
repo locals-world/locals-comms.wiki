@@ -3,10 +3,10 @@ All people can have added value to the community.
 
 #### Become a Partner
 
-### Buy tokens
+#### Buy tokens
 
-### Develop
+#### Develop
 
-### Translate
+#### Translate
 
-### Talk about Locals
+#### Talk about Locals
