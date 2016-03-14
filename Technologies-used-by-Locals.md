@@ -44,7 +44,9 @@ Your avatar (or another entity) can now become the owner and/or occupant of this
 ####Validations contract
 A validation contract in Locals will look like this:
 
-`contract LocalsValidation {
+`
+
+contract LocalsValidation {
     uint validationcount;
     address owner;
     mapping (address => uint) public validators;
@@ -70,7 +72,9 @@ A validation contract in Locals will look like this:
     function countValidations() constant returns (uint count) {
         return validationcount;
     }
-}`
+}
+
+`
 
 ###Pet example
 Say as a local community, we find animal wellbeing very important. We don’t like the nuisance wild cats and dogs bring to our community. That’s why our local community has decided that we should incentivize pet owners to get their pet sterilized. 
