@@ -9,5 +9,5 @@ Locals makes interacting with smart contracts real easy for the end-user through
 
 Locals is a collection of smart objects. A smart object has a user interface, data and a smart contract.
 
-INDEX
+
  
