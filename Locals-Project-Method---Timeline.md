@@ -1,4 +1,4 @@
-### # Stappen plan van hoe we ernaartoe gaan.
+### Stappen plan van hoe we ernaartoe gaan.
 
 1. Avatar - identiteit en laten valideren (je krijgt localcoin)
 2. Localcoin - opzetten van cryptocurrency voor antwerpen. Beginnnen met dezelfde systeem van verdienen en uitgeven zoals A-kaartpunten en verder laten evolueren tot een volledige lokale economie. Bestaande A-kaartpunten worden overgezet naar Localcoin.
