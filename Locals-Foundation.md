@@ -21,18 +21,18 @@ Initial Locals Foundation Token Holders:
 - Stefaan Ponnet, Creative Engineer, Entrepreneur
 - Michael Thuy, A-Labs innovatie manager, City of Antwerp
 - Kristien De Wachter, A-Labs team manager, City of Antwerp
-Ben Adriaenssen, A-Labs creative director, City of Antwerp
-Jan Adriaenssen, Director Strategy and Innovation iMinds
-Rogier De Langhe, Economy Philosopher, University Gent
-Wouter Van Dooren, Head of political science, University of Antwerp
-Maarten Volders, Founder Darefest
-Jannes Van De Maele, CEO, Bagaar
-Bart De Boeck, Entrepreneur & Computerscientist
-Anthony Liekens, Entrepreneur & übergeek
-Gerrie Smits, digital strategy consultant
-Gert Vandermosten, Stadslab 2050, City of Antwerp
-Lieve Vereycken, Co-inpetto
-Lukas Van Beneden, IT student 
-Elke Wambacq, CEO Dinobusters
-Nancy De Vogelaere, CEO Dinobusters
+- Ben Adriaenssen, A-Labs creative director, City of Antwerp
+- Jan Adriaenssen, Director Strategy and Innovation iMinds
+- Rogier De Langhe, Economy Philosopher, University Gent
+- Wouter Van Dooren, Head of political science, University of Antwerp
+- Maarten Volders, Founder Darefest
+- Jannes Van De Maele, CEO, Bagaar
+- Bart De Boeck, Entrepreneur & Computerscientist
+- Anthony Liekens, Entrepreneur & übergeek
+- Gerrie Smits, digital strategy consultant
+- Gert Vandermosten, Stadslab 2050, City of Antwerp
+- Lieve Vereycken, Co-inpetto
+- Lukas Van Beneden, IT student 
+- Elke Wambacq, CEO Dinobusters
+- Nancy De Vogelaere, CEO Dinobusters
 
