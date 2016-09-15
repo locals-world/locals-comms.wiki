@@ -18,9 +18,9 @@ Watch the Locals Foundation Token smart contract here (https://github.com/locals
 
 Initial Locals Foundation Token Holders:
 
--Stefaan Ponnet, Creative Engineer, Entrepreneur
--Michael Thuy, A-Labs innovatie manager, City of Antwerp
--Kristien De Wachter, A-Labs team manager, City of Antwerp
+- Stefaan Ponnet, Creative Engineer, Entrepreneur
+- Michael Thuy, A-Labs innovatie manager, City of Antwerp
+- Kristien De Wachter, A-Labs team manager, City of Antwerp
 Ben Adriaenssen, A-Labs creative director, City of Antwerp
 Jan Adriaenssen, Director Strategy and Innovation iMinds
 Rogier De Langhe, Economy Philosopher, University Gent
