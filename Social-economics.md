@@ -1,6 +1,6 @@
 Locals is empowered by social economics.
 
-For all value added to the community, entities recieve LocalCoins.
+For all value added to a community, entities recieve LocalCoins.
 The more value an entity adds for the community, the more value LocalCoin will have.
 All entities that own LocalCoin, have all interest in a good value for LocalCoin, so they will be adding value.
 
