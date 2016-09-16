@@ -75,11 +75,4 @@ For example our validation contract in Locals looks like this:
     }                               
 
 
-###Pet example
-Say as a local community, we find animal wellbeing very important. We don’t like the nuisance wild cats and dogs bring to our community. That’s why our local community has decided that we should incentivize pet owners to get their pet sterilized. 
-Our community has created a new smart contract:
-IF your pet lives in our community, and is not sterilized yet, the community fund sends LocalCoins to your pet’s contract. These coins can only be used to pay for an animal care professional who is validated by members of the community.
-The pet can then get itself sterilized, and pay the animal care professional.
-
-
 
