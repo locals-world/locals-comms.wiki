@@ -1,4 +1,4 @@
-These examples give an idea of a possible use case for a community in Locals. 
+These examples give an idea for a possible use case for a community in Locals. 
 
 ## The Block ##
 
