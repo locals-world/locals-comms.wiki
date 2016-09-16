@@ -1,4 +1,4 @@
-# Proof of Concept
+# Proof of Concept november 2015
 
 In order to streamline our idea / vision, we chose to start building a prototype. We used polymer in the front end, MQTT to do the device to device communication and Firebase as a storage solution.
 What we learned and set out to learn:
